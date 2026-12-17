@@ -4,7 +4,7 @@
         {
             "label": "g++ ビルド",
             "type": "shell",
-            "command": "touch \"${fileDirname}/input.txt\" && /usr/local/bin/g++ -std=c++23 -g -Wall -Wextra -Wshadow -DLOCAL -D_GLIBCXX_DEBUG -I/Users/sagarayuto/kyopro -I/Users/sagarayuto/kyopro/vendor/ac-library \"${file}\" -o \"${fileDirname}/${fileBasenameNoExtension}.out\"",
+            "command": "touch \"${fileDirname}/input.txt\" && /usr/local/bin/g++ -isysroot \"$(xcrun --sdk macosx --show-sdk-path)\" -std=c++23 -g -Wall -Wextra -Wshadow -DLOCAL -D_GLIBCXX_DEBUG -I/Users/sagarayuto/kyopro -I/Users/sagarayuto/kyopro/vendor/ac-library \"${file}\" -o \"${fileDirname}/${fileBasenameNoExtension}.out\"",
             "group": {
                 "kind": "build",
                 "isDefault": true

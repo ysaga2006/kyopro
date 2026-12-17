@@ -26,9 +26,9 @@
   "C_Cpp.default.intelliSenseMode": "gcc-arm64",
   "code-runner.runInTerminal": true,
   "code-runner.executorMap": {
-    "cpp": "cd $dir && touch input.txt && mkdir -p build && /usr/local/bin/g++ -g -std=c++23 -Wall -Wextra -Wshadow -DLOCAL -D_GLIBCXX_DEBUG -I/Users/sagarayuto/kyopro -I/Users/sagarayuto/kyopro/vendor/ac-library $fileName -o build/$fileNameWithoutExt && if [ -s input.txt ]; then ./build/$fileNameWithoutExt < input.txt; else echo 'compiled: input.txt is empty'; fi"
+    "cpp": "cd $dir && touch input.txt && mkdir -p build && /usr/local/bin/g++ -isysroot \"$(xcrun --sdk macosx --show-sdk-path)\" -g -std=c++23 -Wall -Wextra -Wshadow -DLOCAL -D_GLIBCXX_DEBUG -I/Users/sagarayuto/kyopro -I/Users/sagarayuto/kyopro/vendor/ac-library $fileName -o build/$fileNameWithoutExt && if [ -s input.txt ]; then ./build/$fileNameWithoutExt < input.txt; else echo 'compiled: input.txt is empty'; fi"
   },
   "code-runner.executorMapByFileExtension": {
-    ".cpp": "cd $dir && touch input.txt && mkdir -p build && /usr/local/bin/g++ -g -std=c++23 -Wall -Wextra -Wshadow -DLOCAL -D_GLIBCXX_DEBUG -I/Users/sagarayuto/kyopro -I/Users/sagarayuto/kyopro/vendor/ac-library $fileName -o build/$fileNameWithoutExt && if [ -s input.txt ]; then ./build/$fileNameWithoutExt < input.txt; else echo 'compiled: input.txt is empty'; fi"
+    ".cpp": "cd $dir && touch input.txt && mkdir -p build && /usr/local/bin/g++ -isysroot \"$(xcrun --sdk macosx --show-sdk-path)\" -g -std=c++23 -Wall -Wextra -Wshadow -DLOCAL -D_GLIBCXX_DEBUG -I/Users/sagarayuto/kyopro -I/Users/sagarayuto/kyopro/vendor/ac-library $fileName -o build/$fileNameWithoutExt && if [ -s input.txt ]; then ./build/$fileNameWithoutExt < input.txt; else echo 'compiled: input.txt is empty'; fi"
   }
 }
